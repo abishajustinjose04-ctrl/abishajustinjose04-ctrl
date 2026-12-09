@@ -1,214 +1,202 @@
 
-<!-- =============== ABISHA J | GITHUB PROFILE =============== -->
+# 👋 Hi, I'm Abisha J.
 
-<div align="center">
+### Computer Science Engineering Student | Aspiring Software Developer
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:020617,50:164e63,100:7c3aed&text=ABISHA%20J.&fontColor=ffffff&fontSize=65&fontAlignY=50&animation=twinkling"/>
+📍 Kanyakumari, India  
+🎓 B.E. Computer Science Engineering — St. Xavier's Catholic College of Engineering  
+📅 Expected Graduation: 2028  
+📊 CGPA: 8.89 / 10
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Full-Stack+Developer;Java+%7C+Spring+Boot+%7C+React;Building+Practical+Applications;Always+Learning+Something+New" />
+I enjoy turning ideas into practical software applications. I'm interested in building reliable backend systems, interactive web applications, and user-focused digital experiences.
 
-<br/>
+Currently strengthening my skills in **Java, Spring Boot, React, and full-stack development** while exploring new technologies through projects, competitions, and continuous learning.
 
-<a href="https://abisha-portfolio-woad.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-22D3EE?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-
-<a href="https://linkedin.com/in/abisha-j04">
-<img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
+🌐 **[Portfolio](https://abisha-portfolio-woad.vercel.app/)** | 💼 **[LinkedIn](https://linkedin.com/in/abisha-j04)** | 💻 **[GitHub](https://github.com/abishajustinjose04-ctrl)**
 
 ---
 
-### `01 / WHO AM I?`
+## 👩‍💻 About Me
 
-```text
-> initializing developer profile...
-> identity       : Abisha J.
-> education      : B.E. Computer Science Engineering
-> institution    : St. Xavier's Catholic College of Engineering
-> graduation     : 2028
-> academic score : 8.89 CGPA
-> location       : Kanyakumari, India
-> status         : Learning | Building | Improving
-```
+- 🎓 Third-year Computer Science Engineering undergraduate.
+- 💡 Interested in software development and full-stack engineering.
+- ☕ Learning Java and Spring Boot for backend development.
+- ⚛️ Exploring React and modern frontend development.
+- 🗄️ Working with relational databases such as MySQL and PostgreSQL.
+- 🏆 Participating in hackathons, coding challenges, and technical events.
+- 🌱 Believe in learning by building, experimenting, and improving.
 
-I'm a Computer Science Engineering student interested in software development and building useful digital applications.
-
-I enjoy experimenting with technologies, solving programming problems, and learning through hands-on projects.
+**Career Goal:** To grow as a software developer by building meaningful applications and gaining real-world engineering experience.
 
 ---
 
-### `02 / TECHNOLOGIES I WORK WITH`
+## 🛠️ Technical Skills
 
-<div align="center">
+**Programming Languages**
+- Java
+- Python
+- C
+- JavaScript
 
-**LANGUAGES**
+**Frontend Development**
+- HTML
+- CSS
+- React
+- Vite
+- Tailwind CSS
 
-<img src="https://skillicons.dev/icons?i=java,python,c,js" />
+**Backend Development**
+- Spring Boot
+- Flask
 
-**FRONTEND**
+**Databases**
+- MySQL
+- PostgreSQL
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
-
-**BACKEND & DATABASE**
-
-<img src="https://skillicons.dev/icons?i=spring,flask,postgres,mysql" />
-
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,maven" />
-
-</div>
-
----
-
-### `03 / SELECTED PROJECTS`
-
-**01 — SXCCE ExamPortal**
-
-`JAVA` `SPRING BOOT` `MYSQL`
-
-A web-based examination and assessment management system.
-
-- Role-based authentication
-- Question bank and randomized questions
-- Countdown timer and automatic submission
-- Basic tab-switch monitoring
-
-[↗ Explore Repository](https://github.com/abishajustinjose04-ctrl/sxcce-exam-portal)
+**Development Tools**
+- Git
+- GitHub
+- Visual Studio Code
+- Maven
 
 ---
 
-**02 — CivicConnect AI**
+## 🚀 Featured Projects
 
-`REACT` `PYTHON` `FLASK` `POSTGRESQL`
+### 01. SXCCE ExamPortal
+**Online Examination and Proctoring System**
 
-A smart public complaint management system developed for CodeSprint '26.
+A college mini-project designed to support structured online examinations and assessment management.
 
-- Citizen complaint submission
-- Complaint categorization
-- Location-based complaint information
-- REST API and database integration
-- Admin dashboard
+**Key Features**
+- Role-based authentication.
+- Question bank management.
+- Randomized question delivery.
+- Countdown timer and automatic submission.
+- Basic tab-switch monitoring.
 
-[↗ Explore Repository](https://github.com/abishajustinjose04-ctrl/CivicConnect-AI)
+**Technology:** Java 17 · Spring Boot · MySQL
 
----
-
-**03 — TravelMate Holidays**
-
-`HTML` `CSS` `JAVASCRIPT`
-
-A responsive travel and tourism website developed during frontend internship activities.
-
-- Destination gallery
-- Travel packages and itineraries
-- Booking inquiry form
-- Responsive design
-
-[↗ Explore Repository](https://github.com/abishajustinjose04-ctrl/TravelMate-Holidays)
+🔗 [View Repository](https://github.com/abishajustinjose04-ctrl/sxcce-exam-portal)
 
 ---
 
-**04 — Amma's Kitchen**
+### 02. CivicConnect AI
+**AI-Based Public Complaint Management Prototype**
 
-`REACT` `TYPESCRIPT` `TAILWIND CSS`
+A civic technology prototype developed for CodeSprint '26 to improve the process of reporting and managing public complaints.
 
-A recipe-focused application with interactive cooking experiences.
+**Key Features**
+- Citizen complaint submission.
+- Complaint categorization.
+- Location-based context.
+- REST API integration.
+- PostgreSQL database.
+- Administrative dashboard.
 
-- Recipe discovery
-- Ingredient-based suggestions
-- Cooking assistance
-- English and Tamil support
+**Technology:** React · Python · Flask · PostgreSQL · Tailwind CSS
 
-[↗ Explore Application](https://ammas-kitchen.embarko.app)
-
----
-
-### `04 / ACHIEVEMENTS`
-
-| Recognition | Achievement |
-|---|---|
-| Karka Infini Bug Hunt | 🥈 2nd Prize, qualified for district round |
-| CodeSprint '26 | CivicConnect AI — Prototype Round |
-| Smart India Hackathon | Institutional screening — Round 2 |
-| Research Presentation | Post-Quantum Intrusion Detection System |
-| GitHub | Quickdraw Achievement |
+🔗 [View Repository](https://github.com/abishajustinjose04-ctrl/CivicConnect-AI)
 
 ---
 
-### `05 / INTERNSHIP`
+### 03. TravelMate Holidays
+**Responsive Tourism Website**
 
-**Development Intern — Agileinfo Techytern Solutions LLP**
+A travel and tourism website developed during internship activities, with a focus on responsive layouts and frontend development.
 
-`13 June 2026 — 13 July 2026`
+**Key Focus Areas**
+- Responsive web interfaces.
+- Modular frontend development.
+- User-friendly website structure.
+- Debugging and cross-browser compatibility.
 
+**Technology:** HTML · CSS · JavaScript
+
+🔗 [View Repository](https://github.com/abishajustinjose04-ctrl/TravelMate-Holidays)
+
+---
+
+### 04. Amma's Kitchen
+**Multilingual Recipe and Cooking Application**
+
+A recipe application designed to make everyday cooking more accessible through interactive features and multilingual support.
+
+**Key Features**
+- Recipe discovery.
+- Ingredient-based recipe suggestions.
+- English and Tamil language support.
+- Interactive cooking assistance.
+- Shopping list and cooking tools.
+
+**Technology:** React · TypeScript · Tailwind CSS
+
+🌐 [Live Application](https://ammas-kitchen.embarko.app)  
+🔗 [View Repository](https://github.com/abishajustinjose04-ctrl/amma-s-kitchen)
+
+---
+
+## 💼 Internship Experience
+
+### Development Intern
+**Agileinfo Techytern Solutions LLP**
+
+📅 13 June 2026 – 13 July 2026
+
+**Experience Highlights**
+- Worked on the TravelMate Holidays web project.
 - Developed responsive web interfaces.
-- Worked on TravelMate Holidays.
 - Practised modular frontend development.
-- Improved debugging and cross-browser compatibility.
+- Worked on debugging and improving user experience.
+- Gained practical exposure to web development workflows.
 
 ---
 
-### `06 / CERTIFICATIONS`
+## 🏆 Achievements & Activities
 
-- Java Programming — EduPyramids / SINE, IIT Bombay
-- Digital Productivity with AI — UNICEF
-- Digital Marketing — Alo Info-tech
-- PostgreSQL / RDBMS — SXCCE
-- PHP & MySQL — SWAYAM Plus
-- PHP Web Certification — Simplilearn
-
----
-
-### `07 / GITHUB STATISTICS`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abishajustinjose04-ctrl&show_icons=true&theme=transparent&hide_border=true&title_color=22D3EE&icon_color=8B5CF6&text_color=94A3B8"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishajustinjose04-ctrl&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=94A3B8"/>
-
-</div>
+- 🥈 **Karka Infini Bug Hunt** — Second Prize at college level; qualified for the district round.
+- 🚀 **CodeSprint '26** — CivicConnect AI prototype round.
+- 💡 **Smart India Hackathon** — Institutional screening, Round 2.
+- 🔬 **Research Presentation** — Post-Quantum Intrusion Detection System.
+- 🏅 **GitHub Quickdraw** — GitHub achievement.
 
 ---
 
-### `08 / CONTRIBUTION ANIMATION`
+## 📜 Certifications
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/abishajustinjose04-ctrl/abishajustinjose04-ctrl/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
+1. **Java Programming** — EduPyramids / SINE, IIT Bombay.
+2. **Digital Productivity with AI** — UNICEF.
+3. **Digital Marketing** — Alo Info-tech.
+4. **PostgreSQL / RDBMS** — St. Xavier's Catholic College of Engineering.
+5. **PHP & MySQL** — SWAYAM Plus.
+6. **PHP Web Certification** — Simplilearn.
 
 ---
 
-### `09 / FIND ME ONLINE`
+## 🎯 Current Learning Focus
 
-<div align="center">
+- ☕ Strengthening Java programming and problem-solving.
+- ⚙️ Learning Spring Boot and backend development.
+- ⚛️ Improving React and frontend development skills.
+- 🗄️ Practising SQL and database management.
+- 🧩 Solving coding problems and improving logical thinking.
+- 🚀 Building practical projects and preparing for software development internships.
 
-<a href="https://github.com/abishajustinjose04-ctrl">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-</a>
+---
 
-<a href="https://linkedin.com/in/abisha-j04">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+## 🤝 Let's Connect
 
-<a href="https://abisha-portfolio-woad.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel"/>
-</a>
+I'm open to software development internships, collaborative projects, hackathons, and opportunities to learn from the developer community.
 
-<a href="mailto:abishajustinjose04@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+- 🌐 **Portfolio:** https://abisha-portfolio-woad.vercel.app/
+- 💼 **LinkedIn:** https://linkedin.com/in/abisha-j04
+- 💻 **GitHub:** https://github.com/abishajustinjose04-ctrl
+- 📧 **Email:** abishajustinjose04@gmail.com
 
-<br/><br/>
+---
 
-**"Don't just learn technology. Build something with it."**
+### ✨ A Little About My Approach
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:020617&height=100&section=footer"/>
+> Learn continuously. Build thoughtfully. Improve consistently.
 
-</div>
+Thanks for visiting my profile! 😊
