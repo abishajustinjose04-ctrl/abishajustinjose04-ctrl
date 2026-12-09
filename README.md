@@ -1,112 +1,251 @@
-# 👋 Hi, I'm Abisha J.
 
-### 💻 Computer Science Engineering Student | Full-Stack Developer
+<!-- ================= HEADER ================= -->
 
-I'm a third-year B.E. Computer Science and Engineering student at **St. Xavier's Catholic College of Engineering (SXCCE)**. I'm passionate about software development, learning new technologies, and building practical applications.
+<div align="center">
 
-- 🎓 **Education:** B.E. Computer Science and Engineering
-- 📅 **Expected Graduation:** 2028
-- 📊 **CGPA:** 8.89
-- 📍 **Location:** Kanyakumari, Tamil Nadu, India
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090f,50:4f46e5,100:9333ea&text=Abisha%20J.&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Experiences&descAlignY=60&animation=fadeIn" width="100%" />
 
-🌐 **Portfolio:** https://abisha-portfolio-woad.vercel.app/
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full-Stack+Developer;Java+%7C+Spring+Boot+%7C+React;Exploring+AI-Powered+Solutions;Learning.+Building.+Growing." alt="Typing SVG" />
+
+<p>
+  <a href="https://abisha-portfolio-woad.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/abisha-j04">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:abishajustinjose04@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/abishajustinjose04-ctrl">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## 👋 About Me
 
-- **Programming Languages:** Java, Python, C, JavaScript
-- **Frontend:** HTML5, CSS3, React.js, Vite, Tailwind CSS
-- **Backend:** Spring Boot, Flask, REST APIs, Maven
-- **Databases:** PostgreSQL, MySQL, SQL
-- **Tools:** Git, GitHub, VS Code
-- **Core Concepts:** OOP, Data Structures, DBMS, Operating Systems, Computer Networks
+```yaml
+name: Abisha J.
+role: Computer Science Engineering Student
+college: St. Xavier's Catholic College of Engineering
+degree: B.E. Computer Science and Engineering
+graduation: 2028
+cgpa: 8.89
+location: Kanyakumari, Tamil Nadu, India
 
-## 🚀 Projects
+interests:
+  - Full-Stack Development
+  - Java & Spring Boot
+  - AI-Powered Applications
+  - Data Structures & Problem Solving
+  - Database Management Systems
 
-### 1. 📝 SXCCE ExamPortal
-**Smart Online Examination and Assessment Management System**
+currently_learning:
+  - Advanced Java
+  - Spring Boot
+  - React
+  - Backend Development
+```
 
-An academic mini-project designed to support online examinations and assessment management.
+I'm a third-year Computer Science Engineering student passionate about building practical applications, exploring emerging technologies, and turning ideas into working solutions.
 
-- 🔐 Role-based authentication.
-- 📚 Question bank and randomized question ordering.
-- ⏱️ Examination timer and automatic submission.
-- 👀 Tab-switch monitoring.
+I enjoy learning by building, experimenting with new technologies, and improving my problem-solving skills one challenge at a time.
 
-**Technologies:** Java 17, Spring Boot, Spring Data JPA, MySQL, HTML, CSS, JavaScript, Maven.
+---
 
-🔗 **Repository:** https://github.com/abishajustinjose04-ctrl/sxcce-exam-portal
+## 💻 Tech Stack
 
-### 2. 🌍 CivicConnect AI
-**Smart Public Complaint Management System**
+### Programming Languages
 
-Developed for CodeSprint '26 and shortlisted for the Prototype Round.
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,c,js" />
+</p>
 
-- 📩 Citizen complaint submission and categorization.
-- 📍 Location-based complaint information.
-- 🔗 REST API development.
-- 🗄️ PostgreSQL database integration.
-- 📊 Admin dashboard for complaint management.
+### Frontend Development
 
-**Technologies:** React, Vite, Python, Flask, PostgreSQL, Tailwind CSS.
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
+</p>
 
-🔗 **Repository:** https://github.com/abishajustinjose04-ctrl/CivicConnect-AI
+### Backend & Database
 
-### 3. ✈️ TravelMate Holidays
-**Travel and Tourism Website**
+<p>
+<img src="https://skillicons.dev/icons?i=spring,flask,postgres,mysql" />
+</p>
 
-A responsive travel website developed as part of frontend development activities.
+### Tools & Platforms
 
-- 🏞️ Destination gallery.
-- 🧳 Travel packages and itinerary sections.
-- 📝 Booking inquiry form with validation.
-- 📱 Responsive layouts using Flexbox and CSS Grid.
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,maven" />
+</p>
 
-**Technologies:** HTML5, CSS3, JavaScript, Git.
+---
 
-## 🏆 Achievements
+## 🚀 Featured Projects
 
-- 🥈 **Karka Infini Bug Hunt:** Won 2nd Prize at the college level in a Python debugging competition and qualified for the district round.
-- 🚀 **CodeSprint '26:** CivicConnect AI shortlisted for the Prototype Round.
-- 💡 **Smart India Hackathon:** Shortlisted for Round 2 following institutional-level preliminary screening.
-- 📄 **Research Paper Presentation:** Presented a paper on Post-Quantum Intrusion Detection System.
+<table>
+<tr>
+<td width="50%">
 
-## 💼 Internship Experience
+### 📝 SXCCE ExamPortal
 
-**👩‍💻 Development Intern — Agileinfo Techytern Solutions LLP**
+Smart Online Examination and Assessment Management System.
 
-📅 13 June 2026 – 13 July 2026
+- Role-based authentication
+- Question bank management
+- Randomized questions
+- Countdown timer
+- Automatic submission
+- Basic tab-switch monitoring
 
-- Developed responsive web interfaces using HTML, CSS, and JavaScript.
-- Worked on the TravelMate Holidays website.
-- Practised modular frontend development and responsive design.
-- Improved debugging and cross-browser compatibility skills.
+**Stack:** Java 17, Spring Boot, MySQL, HTML, CSS, JavaScript
+
+<a href="https://github.com/abishajustinjose04-ctrl/sxcce-exam-portal">View Repository →</a>
+
+</td>
+<td width="50%">
+
+### 🌍 CivicConnect AI
+
+AI-powered Smart Public Complaint Management System.
+
+- Citizen complaint submission
+- Complaint categorization
+- Location-based information
+- REST API development
+- Admin dashboard
+- PostgreSQL integration
+
+**Stack:** React, Vite, Flask, Python, PostgreSQL
+
+<a href="https://github.com/abishajustinjose04-ctrl/CivicConnect-AI">View Repository →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ✈️ TravelMate Holidays
+
+Responsive travel and tourism website.
+
+- Destination gallery
+- Travel packages
+- Itinerary sections
+- Booking inquiry form
+- Responsive layouts
+
+**Stack:** HTML, CSS, JavaScript
+
+<a href="https://github.com/abishajustinjose04-ctrl/TravelMate-Holidays">View Repository →</a>
+
+</td>
+<td width="50%">
+
+### 🍲 Amma's Kitchen
+
+A recipe-focused application exploring practical AI-powered cooking experiences.
+
+- Recipe discovery
+- Ingredient-based suggestions
+- Cooking assistance
+- English and Tamil support
+
+**Stack:** React, TypeScript, Tailwind CSS
+
+<a href="https://ammas-kitchen.embarko.app">Explore Project →</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Achievements & Recognition
+
+- 🥈 **Karka Infini Bug Hunt** — 2nd Prize at college level; qualified for district round.
+- 🚀 **CodeSprint '26** — CivicConnect AI shortlisted for the Prototype Round.
+- 💡 **Smart India Hackathon** — Shortlisted for Round 2 after institutional-level preliminary screening.
+- 📄 **Research Paper Presentation** — Presented a paper on Post-Quantum Intrusion Detection System.
+- ⚡ **GitHub Achievement** — Quickdraw.
+
+---
 
 ## 📜 Certifications
 
-1. ☕ Java Programming Certification — EduPyramids / SINE, IIT Bombay (80%).
-2. 📢 Digital Marketing Course — Alo Info-tech Private Limited.
-3. 🤖 Digital Productivity with AI — UNICEF Learning Initiative.
-4. 🗄️ PostgreSQL / RDBMS Practical Training — SXCCE.
-5. 🌐 PHP & MySQL Training — SWAYAM Plus / EduPyramids / SINE, IIT Bombay.
-6. 💻 PHP Web Certification — Simplilearn.
-
-## 🎯 Areas of Interest
-
-- 🌐 Full-Stack Web Development
-- ☕ Java and Spring Boot
-- 🧩 Data Structures and Problem Solving
-- 🗄️ Database Management Systems
-- 🔐 Cybersecurity and Post-Quantum Security
-
-## 🤝 Connect With Me
-
-- 💼 **LinkedIn:** https://linkedin.com/in/abisha-j04
-- 🐙 **GitHub:** https://github.com/abishajustinjose04-ctrl
-- 🌐 **Portfolio:** https://abisha-portfolio-woad.vercel.app/
-- 📧 **Email:** abishajustinjose04@gmail.com
+- ☕ Java Programming — EduPyramids / SINE, IIT Bombay.
+- 🤖 Digital Productivity with AI — UNICEF Learning Initiative.
+- 📢 Digital Marketing — Alo Info-tech.
+- 🗄️ PostgreSQL / RDBMS Practical Training — SXCCE.
+- 🌐 PHP & MySQL — SWAYAM Plus.
+- 💻 PHP Web Certification — Simplilearn.
 
 ---
 
-✨ *Learning, building, and growing one project at a time.* 🚀
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=abishajustinjose04-ctrl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishajustinjose04-ctrl&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=abishajustinjose04-ctrl&theme=tokyonight&hide_border=true" width="75%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/abishajustinjose04-ctrl/abishajustinjose04-ctrl/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- Strengthening Java and Spring Boot fundamentals.
+- Building full-stack applications.
+- Practising Data Structures and Algorithms.
+- Exploring AI-powered application development.
+- Preparing for software development internships.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://abisha-portfolio-woad.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/abisha-j04">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/abishajustinjose04-ctrl">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:abishajustinjose04@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=abishajustinjose04-ctrl&label=Profile%20Views&color=8B5CF6&style=flat" />
+
+<h3>✨ Learning, Building, and Growing One Project at a Time.</h3>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,100:09090f&height=100&section=footer"/>
+
+</div>
