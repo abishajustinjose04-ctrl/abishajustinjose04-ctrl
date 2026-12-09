@@ -1,251 +1,214 @@
 
-<!-- ================= HEADER ================= -->
+<!-- =============== ABISHA J | GITHUB PROFILE =============== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090f,50:4f46e5,100:9333ea&text=Abisha%20J.&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Experiences&descAlignY=60&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:020617,50:164e63,100:7c3aed&text=ABISHA%20J.&fontColor=ffffff&fontSize=65&fontAlignY=50&animation=twinkling"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full-Stack+Developer;Java+%7C+Spring+Boot+%7C+React;Exploring+AI-Powered+Solutions;Learning.+Building.+Growing." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Full-Stack+Developer;Java+%7C+Spring+Boot+%7C+React;Building+Practical+Applications;Always+Learning+Something+New" />
 
-<p>
-  <a href="https://abisha-portfolio-woad.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/abisha-j04">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:abishajustinjose04@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/abishajustinjose04-ctrl">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+<br/>
+
+<a href="https://abisha-portfolio-woad.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-22D3EE?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+<a href="https://linkedin.com/in/abisha-j04">
+<img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 👋 About Me
+### `01 / WHO AM I?`
 
-```yaml
-name: Abisha J.
-role: Computer Science Engineering Student
-college: St. Xavier's Catholic College of Engineering
-degree: B.E. Computer Science and Engineering
-graduation: 2028
-cgpa: 8.89
-location: Kanyakumari, Tamil Nadu, India
-
-interests:
-  - Full-Stack Development
-  - Java & Spring Boot
-  - AI-Powered Applications
-  - Data Structures & Problem Solving
-  - Database Management Systems
-
-currently_learning:
-  - Advanced Java
-  - Spring Boot
-  - React
-  - Backend Development
+```text
+> initializing developer profile...
+> identity       : Abisha J.
+> education      : B.E. Computer Science Engineering
+> institution    : St. Xavier's Catholic College of Engineering
+> graduation     : 2028
+> academic score : 8.89 CGPA
+> location       : Kanyakumari, India
+> status         : Learning | Building | Improving
 ```
 
-I'm a third-year Computer Science Engineering student passionate about building practical applications, exploring emerging technologies, and turning ideas into working solutions.
+I'm a Computer Science Engineering student interested in software development and building useful digital applications.
 
-I enjoy learning by building, experimenting with new technologies, and improving my problem-solving skills one challenge at a time.
+I enjoy experimenting with technologies, solving programming problems, and learning through hands-on projects.
 
 ---
 
-## 💻 Tech Stack
+### `02 / TECHNOLOGIES I WORK WITH`
 
-### Programming Languages
+<div align="center">
 
-<p>
+**LANGUAGES**
+
 <img src="https://skillicons.dev/icons?i=java,python,c,js" />
-</p>
 
-### Frontend Development
+**FRONTEND**
 
-<p>
 <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
-</p>
 
-### Backend & Database
+**BACKEND & DATABASE**
 
-<p>
 <img src="https://skillicons.dev/icons?i=spring,flask,postgres,mysql" />
-</p>
 
-### Tools & Platforms
+**DEVELOPER TOOLS**
 
-<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,maven" />
-</p>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+### `03 / SELECTED PROJECTS`
 
-<table>
-<tr>
-<td width="50%">
+**01 — SXCCE ExamPortal**
 
-### 📝 SXCCE ExamPortal
+`JAVA` `SPRING BOOT` `MYSQL`
 
-Smart Online Examination and Assessment Management System.
+A web-based examination and assessment management system.
 
 - Role-based authentication
-- Question bank management
-- Randomized questions
-- Countdown timer
-- Automatic submission
+- Question bank and randomized questions
+- Countdown timer and automatic submission
 - Basic tab-switch monitoring
 
-**Stack:** Java 17, Spring Boot, MySQL, HTML, CSS, JavaScript
+[↗ Explore Repository](https://github.com/abishajustinjose04-ctrl/sxcce-exam-portal)
 
-<a href="https://github.com/abishajustinjose04-ctrl/sxcce-exam-portal">View Repository →</a>
+---
 
-</td>
-<td width="50%">
+**02 — CivicConnect AI**
 
-### 🌍 CivicConnect AI
+`REACT` `PYTHON` `FLASK` `POSTGRESQL`
 
-AI-powered Smart Public Complaint Management System.
+A smart public complaint management system developed for CodeSprint '26.
 
 - Citizen complaint submission
 - Complaint categorization
-- Location-based information
-- REST API development
+- Location-based complaint information
+- REST API and database integration
 - Admin dashboard
-- PostgreSQL integration
 
-**Stack:** React, Vite, Flask, Python, PostgreSQL
+[↗ Explore Repository](https://github.com/abishajustinjose04-ctrl/CivicConnect-AI)
 
-<a href="https://github.com/abishajustinjose04-ctrl/CivicConnect-AI">View Repository →</a>
+---
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+**03 — TravelMate Holidays**
 
-### ✈️ TravelMate Holidays
+`HTML` `CSS` `JAVASCRIPT`
 
-Responsive travel and tourism website.
+A responsive travel and tourism website developed during frontend internship activities.
 
 - Destination gallery
-- Travel packages
-- Itinerary sections
+- Travel packages and itineraries
 - Booking inquiry form
-- Responsive layouts
+- Responsive design
 
-**Stack:** HTML, CSS, JavaScript
+[↗ Explore Repository](https://github.com/abishajustinjose04-ctrl/TravelMate-Holidays)
 
-<a href="https://github.com/abishajustinjose04-ctrl/TravelMate-Holidays">View Repository →</a>
+---
 
-</td>
-<td width="50%">
+**04 — Amma's Kitchen**
 
-### 🍲 Amma's Kitchen
+`REACT` `TYPESCRIPT` `TAILWIND CSS`
 
-A recipe-focused application exploring practical AI-powered cooking experiences.
+A recipe-focused application with interactive cooking experiences.
 
 - Recipe discovery
 - Ingredient-based suggestions
 - Cooking assistance
 - English and Tamil support
 
-**Stack:** React, TypeScript, Tailwind CSS
-
-<a href="https://ammas-kitchen.embarko.app">Explore Project →</a>
-
-</td>
-</tr>
-</table>
+[↗ Explore Application](https://ammas-kitchen.embarko.app)
 
 ---
 
-## 🏆 Achievements & Recognition
+### `04 / ACHIEVEMENTS`
 
-- 🥈 **Karka Infini Bug Hunt** — 2nd Prize at college level; qualified for district round.
-- 🚀 **CodeSprint '26** — CivicConnect AI shortlisted for the Prototype Round.
-- 💡 **Smart India Hackathon** — Shortlisted for Round 2 after institutional-level preliminary screening.
-- 📄 **Research Paper Presentation** — Presented a paper on Post-Quantum Intrusion Detection System.
-- ⚡ **GitHub Achievement** — Quickdraw.
-
----
-
-## 📜 Certifications
-
-- ☕ Java Programming — EduPyramids / SINE, IIT Bombay.
-- 🤖 Digital Productivity with AI — UNICEF Learning Initiative.
-- 📢 Digital Marketing — Alo Info-tech.
-- 🗄️ PostgreSQL / RDBMS Practical Training — SXCCE.
-- 🌐 PHP & MySQL — SWAYAM Plus.
-- 💻 PHP Web Certification — Simplilearn.
+| Recognition | Achievement |
+|---|---|
+| Karka Infini Bug Hunt | 🥈 2nd Prize, qualified for district round |
+| CodeSprint '26 | CivicConnect AI — Prototype Round |
+| Smart India Hackathon | Institutional screening — Round 2 |
+| Research Presentation | Post-Quantum Intrusion Detection System |
+| GitHub | Quickdraw Achievement |
 
 ---
 
-## 📊 GitHub Analytics
+### `05 / INTERNSHIP`
+
+**Development Intern — Agileinfo Techytern Solutions LLP**
+
+`13 June 2026 — 13 July 2026`
+
+- Developed responsive web interfaces.
+- Worked on TravelMate Holidays.
+- Practised modular frontend development.
+- Improved debugging and cross-browser compatibility.
+
+---
+
+### `06 / CERTIFICATIONS`
+
+- Java Programming — EduPyramids / SINE, IIT Bombay
+- Digital Productivity with AI — UNICEF
+- Digital Marketing — Alo Info-tech
+- PostgreSQL / RDBMS — SXCCE
+- PHP & MySQL — SWAYAM Plus
+- PHP Web Certification — Simplilearn
+
+---
+
+### `07 / GITHUB STATISTICS`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abishajustinjose04-ctrl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abishajustinjose04-ctrl&show_icons=true&theme=transparent&hide_border=true&title_color=22D3EE&icon_color=8B5CF6&text_color=94A3B8"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishajustinjose04-ctrl&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=abishajustinjose04-ctrl&theme=tokyonight&hide_border=true" width="75%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishajustinjose04-ctrl&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=94A3B8"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+### `08 / CONTRIBUTION ANIMATION`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abishajustinjose04-ctrl/abishajustinjose04-ctrl/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+<img src="https://raw.githubusercontent.com/abishajustinjose04-ctrl/abishajustinjose04-ctrl/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
 ---
 
-## 🎯 Current Focus
-
-- Strengthening Java and Spring Boot fundamentals.
-- Building full-stack applications.
-- Practising Data Structures and Algorithms.
-- Exploring AI-powered application development.
-- Preparing for software development internships.
-
----
-
-## 🤝 Let's Connect
+### `09 / FIND ME ONLINE`
 
 <div align="center">
 
-<a href="https://abisha-portfolio-woad.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://github.com/abishajustinjose04-ctrl">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://linkedin.com/in/abisha-j04">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://github.com/abishajustinjose04-ctrl">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://abisha-portfolio-woad.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel"/>
 </a>
 
 <a href="mailto:abishajustinjose04@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=abishajustinjose04-ctrl&label=Profile%20Views&color=8B5CF6&style=flat" />
+**"Don't just learn technology. Build something with it."**
 
-<h3>✨ Learning, Building, and Growing One Project at a Time.</h3>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,100:09090f&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:020617&height=100&section=footer"/>
 
 </div>
